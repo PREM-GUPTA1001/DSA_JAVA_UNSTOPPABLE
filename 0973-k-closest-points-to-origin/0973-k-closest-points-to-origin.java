@@ -1,30 +1,25 @@
-import java.util.*;
-
 class Solution {
     public int[][] kClosest(int[][] points, int k) {
+        // Input: points = [[1,3],[-2,2]], k = 1
+// Output: [[-2,2]]
 
-        // Origin fixed hai: (0,0)
-        // Har point ki distance calculate karke compare karenge
+// dis 0th index from origin(0,0) -->  1-0)^2 + (3 - 0)^2 = 1^2 + 3^2 = 10
+// dis 1st index from origin(0,0) --> -2 -0)^2 + (2 - 0)^2 = -2^2 + 2^2 = 8
 
-        Arrays.sort(points, (a, b) -> {
-            // Point a ki origin se squared distance
-            int distA = a[0] * a[0] + a[1] * a[1];
+// so we directly go for squares of these two indexes
 
-            // Point b ki origin se squared distance
-            int distB = b[0] * b[0] + b[1] * b[1];
+// 1,3 --> 1 *1 + 3 * 3 = 10
+// -2,2 --> -2 * -2 + 2 * 2 = 4 + 4 = 8
+// 8 < 10 -->  -2,2 --> 2nd row pehle aae as comp to 1st one
+    // hume points ko  8
+    Arrays.sort(points, (a, b) -> Integer.compare(a[0] *  a[0] + a[1] * a[1],b[0] *  b[0] + b[1] * b[1]));
 
-            // Smaller distance wala point pehle aayega
-            return Integer.compare(distA, distB);
-        });
+    // -2,2 --> 1,3
+    int[][] ans = new int[k][2];
 
-        // Sorting ke baad pehle k points closest hain
-        int[][] result = new int[k][2];
-
-        for (int i = 0; i < k; i++) {
-            result[i] = points[i];
-        }
-
-        // K closest points return karenge
-        return result;
+    for(int i = 0; i < k; i++){
+        ans[i] = points[i]; 
+    }
+    return ans;
     }
 }
