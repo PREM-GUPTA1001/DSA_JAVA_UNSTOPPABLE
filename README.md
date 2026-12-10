@@ -221,6 +221,7 @@ This repository serves as collection of my solutions to various GeeksforGeeks Da
 |  |
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/PREM-GUPTA8851/DSA_JAVA_UNSTOPPABLE/tree/master/0102-binary-tree-level-order-traversal) |
+| [0701-insert-into-a-binary-search-tree](https://github.com/PREM-GUPTA8851/DSA_JAVA_UNSTOPPABLE/tree/master/0701-insert-into-a-binary-search-tree) |
 ## Breadth-First Search
 |  |
 | ------- |
@@ -230,6 +231,7 @@ This repository serves as collection of my solutions to various GeeksforGeeks Da
 |  |
 | ------- |
 | [0102-binary-tree-level-order-traversal](https://github.com/PREM-GUPTA8851/DSA_JAVA_UNSTOPPABLE/tree/master/0102-binary-tree-level-order-traversal) |
+| [0701-insert-into-a-binary-search-tree](https://github.com/PREM-GUPTA8851/DSA_JAVA_UNSTOPPABLE/tree/master/0701-insert-into-a-binary-search-tree) |
 ## Simulation
 |  |
 | ------- |
@@ -438,6 +440,10 @@ This repository serves as collection of my solutions to various GeeksforGeeks Da
 |  |
 | ------- |
 | [0208-implement-trie-prefix-tree](https://github.com/PREM-GUPTA8851/DSA_JAVA_UNSTOPPABLE/tree/master/0208-implement-trie-prefix-tree) |
+## Binary Search Tree
+|  |
+| ------- |
+| [0701-insert-into-a-binary-search-tree](https://github.com/PREM-GUPTA8851/DSA_JAVA_UNSTOPPABLE/tree/master/0701-insert-into-a-binary-search-tree) |
 <!---LeetCode Topics End-->
 
 
