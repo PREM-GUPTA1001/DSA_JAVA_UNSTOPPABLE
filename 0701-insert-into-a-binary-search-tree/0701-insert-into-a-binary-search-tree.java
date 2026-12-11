@@ -15,7 +15,7 @@
  */
 class Solution {
     public TreeNode insertIntoBST(TreeNode root, int val) {
-
+// 4,2,7,1,3 --> val = 5
         // Agar root null hai, toh yahi naya node insert hoga
         if (root == null) {
             return new TreeNode(val);
