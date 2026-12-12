@@ -108,7 +108,7 @@ class Solution {
             PQ mein pehle se {7,3}, {7,4}, {13,2} bhi hain.
             Ab {3,3} sabse chhota hai.
 
-            ITERATION 3:
+            
             PQ se {3,3} nikla
             node = 3, weight = 3
 
