@@ -77,7 +77,7 @@ class Solution {
 
                 if (!visited[neighbour]) {
 
-                    int edgeWeight =
+                int edgeWeight =
                         Math.abs(points[node][0] - points[neighbour][0]) +
                         Math.abs(points[node][1] - points[neighbour][1]);
 
