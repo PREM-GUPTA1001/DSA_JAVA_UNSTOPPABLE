@@ -1,18 +1,10 @@
 class Solution {
     public int longestCycle(int[] edges) {
-         // logic isme mera y h start krte h node 0 se
-         // check neighbour(3) unvisited mark visited
-         // check neighbour(2) unvisited mark visited
-         // check neighbour(4).. unvi... marked them visited
-         // check neighbour(3)... again we get here at 3 means 
-         // jha se chle the whi aa gye // 3 already visited h 
-         // means jo already visited h waps se usi vertex (node) p 
-         // aapn aa gye means cycle mil gyi 
-         // Time --> V+e
-        //  space --> V (visitd araay)
         int n = edges.length;
 
+        boolean[] visited = new boolean[n];
         int[] visitTime = new int[n];
+
         Arrays.fill(visitTime, -1);
 
         int time = 0;
@@ -20,20 +12,31 @@ class Solution {
 
         for (int i = 0; i < n; i++) {
 
-            // Already kisi traversal mein visit hua toh skip
-            if (visitTime[i] != -1) continue;
+            // Jo node pehle hi visit ho chuka hai, usse skip karo
+            if (visited[i]) continue;
 
             int node = i;
             int startTime = time;
 
-            while (node != -1 && visitTime[node] == -1) {
+            while (node != -1 && !visited[node]) {
+
+                // Neighbour ko visited mark kiya
+                visited[node] = true;
+
+                // Kis time par visit kiya, wo store kiya
                 visitTime[node] = time++;
+
+                // Ab uske neighbour par jao
                 node = edges[node];
             }
 
-            // Node visited hai aur isi traversal mein visit hua tha
+            // Agar wapas kisi visited node par aaye
             if (node != -1 && visitTime[node] >= startTime) {
-                ans = Math.max(ans, time - visitTime[node]);
+
+                // Cycle ki length = current time - node ka visit time
+                int length = time - visitTime[node];
+
+                ans = Math.max(ans, length);
             }
         }
 
