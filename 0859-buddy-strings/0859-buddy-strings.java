@@ -5,6 +5,7 @@ class Solution {
         received aur expected string same length ki honi chahiye.
 
         Agar dono same hain toh duplicate character check krenge,
+        
         kyunki same characters ko swap krne se string same rhegi.
 
         Agar different hain toh 2 positions find krenge jha characters
