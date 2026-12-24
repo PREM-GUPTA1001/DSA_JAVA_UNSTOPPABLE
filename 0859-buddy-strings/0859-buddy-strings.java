@@ -2,6 +2,7 @@ class Solution {
     public boolean buddyStrings(String s, String goal) {
         /*
         working :--
+        
         received aur expected string same length ki honi chahiye.
 
         Agar dono same hain toh duplicate character check krenge,
