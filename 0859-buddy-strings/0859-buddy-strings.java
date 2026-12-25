@@ -10,6 +10,7 @@ class Solution {
         kyunki same characters ko swap krne se string same rhegi.
 
         Agar different hain toh 2 positions find krenge jha characters
+       
         alag hain, fir unko swap krke check krenge ki goal bni ya nhi.
         */
 
