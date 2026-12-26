@@ -3,7 +3,9 @@ class Solution {
         /*
         working :--
         
-        received aur expected string same length ki honi chahiye.
+        received aur expected string same length 
+        
+        ki honi chahiye.
 
         Agar dono same hain toh duplicate character check krenge,
         
