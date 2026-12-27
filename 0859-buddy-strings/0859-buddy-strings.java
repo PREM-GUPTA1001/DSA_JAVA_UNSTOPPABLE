@@ -1,6 +1,7 @@
 class Solution {
     public boolean buddyStrings(String s, String goal) {
         /*
+       
         working :--
         
         received aur expected string same length 
