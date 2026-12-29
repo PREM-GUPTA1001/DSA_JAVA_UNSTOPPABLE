@@ -17,13 +17,18 @@ class Solution {
        
         alag hain, fir unko swap krke check krenge ki goal bni ya nhi.
         */
-        // abcd  acbd
+        // s-->abcd  g-->acbd
+        // s-->aa    g-->aa
         if (s.length() != goal.length()) return false;
+// aa == aa 
 
         if (s.equals(goal)) {
-            for (int i = 0; i < s.length(); i++) {
-                for (int j = i + 1; j < s.length(); j++) {
+            for (int i = 0; i < s.length(); i++) { // 0 --> 2 --> 0 < 2
+
+                for (int j = i + 1; j < s.length(); j++) { // 1 < 2 
+
                     if (s.charAt(i) == s.charAt(j)) {
+                        // a == a
                         return true;
                     }
                 }
@@ -33,13 +38,18 @@ class Solution {
 
         int first = -1;
         int second = -1;
-
+// s --> abcd || g --> acbd
+// i --> 0 ; i < s.length() (4); i++
         for (int i = 0; i < s.length(); i++) {
+// s.charAt(0) != goal.charAt(0) --> a == a --> skip aange bdho
+// i --> 1 --> b != c  first = 1
+// i --> 2 --> c != b  second = 2
             if (s.charAt(i) != goal.charAt(i)) {
                 if (first == -1) {
                     first = i;
                 } else if (second == -1) {
                     second = i;
+                    // second = 0
                 } else {
                     return false;
                 }
@@ -49,5 +59,11 @@ class Solution {
         return second != -1
             && s.charAt(first) == goal.charAt(second)
             && s.charAt(second) == goal.charAt(first);
+        // second != -1 && s.charAt(1) == goal.charAt(2)  
+        // b == b
+        // s.charAt(2) == goal.charAt(1)
+        // c == c
+        // true
+
     }
 }
