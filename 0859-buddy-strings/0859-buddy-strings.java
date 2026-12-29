@@ -17,7 +17,7 @@ class Solution {
        
         alag hain, fir unko swap krke check krenge ki goal bni ya nhi.
         */
-
+        // abcd  acbd
         if (s.length() != goal.length()) return false;
 
         if (s.equals(goal)) {
