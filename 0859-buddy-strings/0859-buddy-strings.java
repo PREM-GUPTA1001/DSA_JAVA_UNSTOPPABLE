@@ -1,7 +1,6 @@
 class Solution {
     public boolean buddyStrings(String s, String goal) {
         /*
-       
         working :--
         
         received aur expected string same length 
@@ -18,17 +17,20 @@ class Solution {
         alag hain, fir unko swap krke check krenge ki goal bni ya nhi.
         */
         // s-->abcd  g-->acbd
-        // s-->aa    g-->aa
+        // s-->aa    g-->aa  
+        // s-->abc   g-->abc
         if (s.length() != goal.length()) return false;
 // aa == aa 
-
         if (s.equals(goal)) {
-            for (int i = 0; i < s.length(); i++) { // 0 --> 2 --> 0 < 2
-
-                for (int j = i + 1; j < s.length(); j++) { // 1 < 2 
-
+// abc == abc
+            for (int i = 0; i < s.length(); i++) { 
+// 0 --> 2 --> 0 < 2
+// i --> 0 ; i < 3
+                for (int j = i + 1; j < s.length(); j++) { 
+// 1 < 2 
+// j --> 1 ; j < 3 
                     if (s.charAt(i) == s.charAt(j)) {
-                        // a == a
+//                         
                         return true;
                     }
                 }
