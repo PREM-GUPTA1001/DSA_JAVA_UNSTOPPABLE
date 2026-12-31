@@ -4,6 +4,7 @@ class Solution {
         int maxImbalance = 0;
 
         // Dry run: s = "][]["...
+       
         // balance = 0, maxImbalance = 0
 
         for (int i = 0; i < s.length(); i++) {
