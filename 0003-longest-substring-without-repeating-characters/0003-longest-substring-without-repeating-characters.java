@@ -48,6 +48,7 @@ return maxLen = 3
 
         for(int right = 0; right < s.length(); right++){
             // for removing or checking duplicates
+           
             // if duplicates exists, shrink window from left
             while(set.contains(s.charAt(right))){
                 set.remove(s.charAt(left));
